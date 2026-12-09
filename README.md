@@ -8,7 +8,7 @@
 > - [Repository](https://github.com/AADavin/ZOMBI2)
 > - [Documentation](https://aadavin.github.io/ZOMBI2/)
 > - [Guide for Zombi 1 users](https://aadavin.github.io/ZOMBI2/docs/from-zombi1/)
-> - [Preprint](https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1)
+> - [Preprint](https://doi.org/10.64898/2026.12.06.771687)
 > - Install: `pip install zombi2`
 
 <img src="https://github.com/AADavin/Zombi/blob/master/Images/ZombiLogo.png" alt="zombilogo" height = "150" width="300"/>
