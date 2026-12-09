@@ -1,4 +1,15 @@
-
+> [!IMPORTANT]
+> **ZOMBI2: a rewritten successor to Zombi 1**
+>
+> ZOMBI2 simulates species trees, genomes, sequences, traits and their dependencies.
+> Nothing carries over automatically.
+> This repository stays online for people who need Zombi 1.
+>
+> - [Repository](https://github.com/AADavin/ZOMBI2)
+> - [Documentation](https://aadavin.github.io/ZOMBI2/)
+> - [Guide for Zombi 1 users](https://aadavin.github.io/ZOMBI2/docs/from-zombi1/)
+> - [Preprint](https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1)
+> - Install: `pip install zombi2`
 
 <img src="https://github.com/AADavin/Zombi/blob/master/Images/ZombiLogo.png" alt="zombilogo" height = "150" width="300"/>
 
